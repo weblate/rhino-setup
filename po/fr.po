@@ -6,8 +6,8 @@ msgstr ""
 "Project-Id-Version: rhino-setup 0.1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/rhino-linux/rhino-setup/issues\n"
 "POT-Creation-Date: 2022-10-29 20:26+0000\n"
-"PO-Revision-Date: 2024-12-18 23:00+0000\n"
-"Last-Translator: Phantomwise <phantomwise67@protonmail.com>\n"
+"PO-Revision-Date: 2026-12-17 17:51+0000\n"
+"Last-Translator: Arka Khorchidian <arkakhorchidianbrand@gmail.com>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/rhino-linux/rhino-"
 "setup/fr/>\n"
 "Language: fr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.9.2-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: src/done.rs:56
 msgid "Reboot Now"
@@ -35,7 +35,7 @@ msgstr "Redémarrez votre appareil pour profiter de Rhino Linux."
 
 #: src/done.rs:108
 msgid "Something went wrong"
-msgstr ""
+msgstr "Une erreur s'est produite"
 
 #: src/done.rs:109
 msgid "Please contact the distribution developers."
@@ -56,6 +56,8 @@ msgstr ""
 #: src/extra_settings.rs:60
 msgid "Nala is an alternative front-end to APT, featuring a beautiful UI/UX."
 msgstr ""
+"Nala est une interface alternative à APT, avec une belle interface et une "
+"bonne expérience utilisateur."
 
 #: src/extra_settings.rs:72
 msgid ""
@@ -83,7 +85,7 @@ msgstr "Le dépôt Flathub sera également configuré."
 
 #: src/package_manager.rs:64
 msgid "System for application virtualization."
-msgstr ""
+msgstr "Système de virtualisation d'applications."
 
 #: src/package_manager.rs:76
 msgid "Uses the Snapcraft repository. Default in Ubuntu."
@@ -102,7 +104,7 @@ msgstr "Installera les dépendances nécessaires pour exécuter des AppImages."
 
 #: src/package_manager.rs:91
 msgid "Self-contained and compressed executable format for the Linux platform."
-msgstr ""
+msgstr "Format exécutable autonome et compressé pour la plateforme Linux."
 
 #: src/progress.rs:37
 msgid "The changes are being applied. Please Wait..."
@@ -111,11 +113,11 @@ msgstr ""
 
 #: src/welcome.rs:44
 msgid "Make your choices, this wizard will take care of everything."
-msgstr ""
+msgstr "Faites vos choix, cet assistant s'occupe de tout."
 
 #: src/welcome.rs:46
 msgid "Let's Start"
-msgstr ""
+msgstr "C'est parti"
 
 #: src/main.rs:69
 msgid "Back"
@@ -123,4 +125,4 @@ msgstr "Précédent"
 
 #: src/main.rs:149
 msgid "Rhino Setup"
-msgstr ""
+msgstr "Configuration de Rhino"
